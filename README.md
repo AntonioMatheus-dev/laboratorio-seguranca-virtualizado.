@@ -58,7 +58,11 @@ As capturas de tela e os resultados dos testes serão disponibilizados na pasta 
 ## Aviso de segurança
 
 Este projeto é exclusivamente educacional. A rota vulnerável `/sqli` deve ser utilizada somente em ambiente isolado de laboratório e nunca deve ser disponibilizada publicamente.
+## Documentação
 
+O relatório técnico completo do laboratório está disponível abaixo:
+
+[📄 Visualizar relatório técnico em PDF](Relatorio-Laboratorio-RDP-WAF.pdf)
 ## Autor
 
 Projeto acadêmico desenvolvido para fins de estudo em infraestrutura e segurança da informação.
