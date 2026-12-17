@@ -62,7 +62,7 @@ Este projeto é exclusivamente educacional. A rota vulnerável `/sqli` deve ser 
 
 O relatório técnico completo do laboratório está disponível abaixo:
 
-[📄 Visualizar relatório técnico em PDF](Relatorio-Laboratorio-RDP-WAF.pdf)
+[📄 Visualizar relatório técnico em PDF](docs/Relatorio-Laboratorio-RDP-WAF.pdf)
 ## Autor
 
 Projeto acadêmico desenvolvido para fins de estudo em infraestrutura e segurança da informação.
